@@ -1,7 +1,27 @@
-# DSA
-Solutions to coding problems from LeetCode.
+# Problem Solving Journal
+
+A growing collection of my LeetCode solutions, organised by problem and topic. I use this repository to practise data structures, algorithms and the problem-solving patterns that show up in technical interviews.
+
+## What you'll find
+
+- Individual folders for solved problems.
+- Topic groupings generated from the problem tags.
+- Practice across arrays, hashing, two pointers, greedy methods, sorting, dynamic programming, binary search, sliding windows, stacks and more.
+
+## How I approach a problem
+
+1. Understand the constraints and edge cases.
+2. Identify a suitable data structure or algorithmic pattern.
+3. Work through a small example before coding.
+4. Check time and space complexity.
+5. Revisit the solution to understand possible improvements.
+
+## Browse solutions
+
+The topic index below is maintained by the LeetCode export workflow. Open a problem folder to see its implementation.
 
 <!---LeetCode Topics Start-->
+
 # LeetCode Topics
 ## Array
 |  |
